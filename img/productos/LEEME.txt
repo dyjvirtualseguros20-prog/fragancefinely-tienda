@@ -1,0 +1,10 @@
+Aquí van las fotos de los perfumes.
+
+Nombre de cada foto = id del producto en minúsculas + .jpg
+  P001 -> p001.jpg
+  P002 -> p002.jpg
+  ...
+
+En cuanto subas una foto con ese nombre, la página la usa sola.
+Mientras no exista, se ve la tarjeta negra con el nombre en dorado.
+Consejo: fotos verticales (por ejemplo 800 x 1000 px) y de menos de 300 KB.
