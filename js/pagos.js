@@ -9,7 +9,7 @@
   'use strict';
 
   var CONFIG = {
-    whatsapp: '573102892285', // número con indicativo 57, sin + ni espacios
+    whatsapp: '573107260024', // número con indicativo 57, sin + ni espacios
     instagram: 'fragancefinely',
     ciudad: 'Bogotá',
     // Opciones que ve el cliente en "Forma de pago"
